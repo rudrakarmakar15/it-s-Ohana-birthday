@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#feecea">
+  <meta name="description" content="A little birthday surprise for Ohana.">
+  <title>Happy Birthday, Ohana! 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@400;500;600;700;800&family=Titan+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main id="wrapper">
+    <div class="flag__birthday" aria-hidden="true">
+      <img src="images/1.png" alt="" class="flag__left">
+      <img src="images/1.png" alt="" class="flag__right">
+    </div>
+
+    <section class="content" aria-label="Birthday greeting">
+      <div class="left">
+        <div class="title">
+          <h1 class="happy" aria-label="Happy"><span>H</span><span>a</span><span>p</span><span>p</span><span>y</span></h1>
+          <h1 class="birthday" aria-label="Birthday"><span>B</span><span>i</span><span>r</span><span>t</span><span>h</span><span>d</span><span>a</span><span>y</span></h1>
+          <h1 class="Ohana" aria-label="Ohana"><span>O</span><span>h</span><span>a</span><span>n</span><span>a</span></h1>
+          <div class="hat" aria-hidden="true"><img src="images/hat.png" alt=""></div>
+        </div>
+
+        <div class="date__of__birth"><span>10 December</span></div>
+
+        <button class="open-letter-button" id="openLetterBtn" type="button">
+          <span>Open your surprise</span>
+          <span class="button-envelope" aria-hidden="true">✉</span>
+        </button>
+        <p class="tap-hint">A little something made just for you ♡</p>
+      </div>
+
+      <div class="right">
+        <div class="box__account">
+          <div class="image">
+            <!-- Replace images/unnamed.png with Ohana's photo later; keep the same filename. -->
+            <img src="images/unnamed.png" alt="Ohana's picture" class="ohana-photo">
+          </div>
+          <div class="name"><span>Ohana</span><span aria-hidden="true">♡</span></div>
+          <div class="balloon-cluster balloon-cluster--left" aria-hidden="true">
+            <span class="balloon balloon--rose"><i></i></span>
+            <span class="balloon balloon--lilac"><i></i></span>
+            <span class="balloon balloon--peach"><i></i></span>
+          </div>
+          <div class="balloon-cluster balloon-cluster--right" aria-hidden="true">
+            <span class="balloon balloon--blue"><i></i></span>
+            <span class="balloon balloon--pink"><i></i></span>
+            <span class="balloon balloon--mint"><i></i></span>
+          </div>
+        </div>
+
+        <div class="cricle" aria-hidden="true">
+          <div class="text__cricle">
+            <span style="--i:1">h</span><span style="--i:2">a</span><span style="--i:3">p</span>
+            <span style="--i:4">p</span><span style="--i:5">y</span><span style="--i:6">-</span>
+            <span style="--i:7">b</span><span style="--i:8">i</span><span style="--i:9">r</span>
+            <span style="--i:10">t</span><span style="--i:11">h</span><span style="--i:12">d</span>
+            <span style="--i:13">a</span><span style="--i:14">y</span><span style="--i:15">-</span>
+          </div>
+          <span class="circle-heart">♥</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="decorate_star star1" aria-hidden="true"></div>
+    <div class="decorate_star star2" aria-hidden="true"></div>
+    <div class="decorate_star star3" aria-hidden="true"></div>
+    <div class="decorate_star star4" aria-hidden="true"></div>
+    <div class="decorate_star star5" aria-hidden="true"></div>
+    <div class="decorate_flower flower-one" aria-hidden="true"><img src="images/decorate_flower.png" alt=""></div>
+    <div class="decorate_flower flower-two" aria-hidden="true"><img src="images/decorate_flower.png" alt=""></div>
+    <div class="decorate_flower flower-three" aria-hidden="true"><img src="images/decorate_flower.png" alt=""></div>
+    <div class="decorate_bottom" aria-hidden="true"><img src="images/decorate.png" alt=""></div>
+    <div class="smiley__icon" aria-hidden="true"><img src="images/smiley_icon.png" alt=""></div>
+
+    <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+    <!-- Birthday letter modal -->
+    <section class="boxMail" id="birthdayModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="letterHeading">
+      <button class="close-letter" id="closeLetterBtn" type="button" aria-label="Close birthday letter">×</button>
+      <div class="boxMail-container" id="letterCard">
+        <div class="card1">
+          <div class="userImg">
+            <img src="images/unnamed.png" alt="Ohana" class="ohana-photo">
+          </div>
+          <p class="username">A little note for Ohana <span>💗</span></p>
+          <h2>Happy<br>Birthday!</h2>
+          <img class="cover-heart" src="images/heart_letter.png" alt="" aria-hidden="true">
+          <p class="cover-caption">It's for you ♡</p>
+        </div>
+
+        <article class="card2">
+          <div class="letter-inner">
+            <p class="letter-eyebrow">A special message for you</p>
+            <h2 id="letterHeading">To You! <span aria-hidden="true">♡</span></h2>
+            <div class="wish-copy" id="wishText" aria-live="polite"></div>
+            <div class="letter-signoff">Keep smiling and shining! <span>💝</span></div>
+            <img class="letter-doodle" src="images/mewmew.gif" alt="Cute animated character">
+          </div>
+        </article>
+      </div>
+      <p class="modal-hint">A lettle wish from your DADA ♡</p>
+    </section>
+
+    <audio id="bgMusic" loop preload="none">
+      <source src="happyBirthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicToggle" type="button" aria-label="Play birthday music" title="Play music">
+      <span class="music-note" aria-hidden="true">♫</span>
+    </button>
+  </main>
+</body>
+</html>
